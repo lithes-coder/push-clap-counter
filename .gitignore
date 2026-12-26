@@ -1,0 +1,17 @@
+# Virtual environment & caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+
+# Cloned empty reference repo & generated recordings
+base_repo/
+recordings/
+
+# Auto-downloaded MediaPipe model & temp audio
+models/
+assets/*.wav.tmp
+
+# OS files
+.DS_Store
+Thumbs.db
